@@ -1,3 +1,5 @@
+[[https://github.com/mishuvale91/basket-statistic-scraper/blob/main/basketball.jpg|alt=basketball]]
+
 # Bienvenidos al proyecto de basket-statistic-scraper wiki!
 
 [[https://github.com/mishuvale91/basket-statistic-scraper/blob/main/basketball.jpg|alt=basketball]]
@@ -14,17 +16,17 @@
 
 ## La estructura del proyecto es el siguiente:
 
-> csv
+> ### csv
 1. players_acb_2016_2020.csv
 2. players_lega_2016_2020.csv
 3. players_acb-lega_2016_2020.csv
 
-> doc
+> ### doc
 `urls_acb.txt`
 1. LICENSE
 2. README.md
 
-> src
+>###  src
 1. ACBStatisticsScraper.py
 2. LegaStatisticsScraper.py
 3. LeagueScraperFactory.py
