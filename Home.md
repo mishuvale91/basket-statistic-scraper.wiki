@@ -35,7 +35,7 @@
 
 ***
 
-## Descripción de archivos en Pyhton (py)
+## Descripción de archivos en Pyhton (.py)
 
 ### 1. ACBStatisticsScraper.py
 
