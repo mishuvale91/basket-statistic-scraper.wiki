@@ -1,13 +1,18 @@
-**Bienvenidos al proyecto de basket-statistic-scraper wiki!**
+# Bienvenidos al proyecto de basket-statistic-scraper wiki!
 
 [[https://github.com/mishuvale91/basket-statistic-scraper/blob/main/basketball.jpg|alt=basketball]]
 
-**Los integrantes son:**
+***
+
+## Los integrantes son:
 
 * Juan Manuel Penalta Rodríguez
 * Michaelle Estefanía Valenzuela Sangoquiza
 
-**La estructura del proyecto es el siguiente:**
+
+***
+
+## La estructura del proyecto es el siguiente:
 
 > csv
 1. players_acb_2016_2020.csv
@@ -26,25 +31,27 @@
 4. main.py
 5. Utils.py
 
-**Descripción de archivos en Pyhton (py)**
+***
 
-**1. ACBStatisticsScraper.py**
+## Descripción de archivos en Pyhton (py)
+
+### 1. ACBStatisticsScraper.py
 
 Este fichero se encarga de realizar la extracción de los datos de la liga de baloncesto ACB.
 El método principal es _**getSeasonPlaters(season)**_, esta llama al método _**getSeasonTeams**_, para obtener todos los equipos de una temporada. 
 Después recorre equipo por equipo a través del método _**getTeamGames**_, que el mismo devuelve una lista de los partidos jugados como local por el equipo. 
 Para obtener cada partido se llama al método _**getGamePlayers**_, que se encarga de extraer finalmente las estadísticas de los jugadores que jugaron el partido respectivo.
 
-**2.LegaStatisticsScraper.py**
+### 2.LegaStatisticsScraper.py
 
 Este fichero se encarga de realizar la extracción de los datos de la liga de baloncesto Lega. 
 El proceso de extracción de la información se lo realiza de igual forma como se detallo en el fichero **“ACBStatisticsScraper.py”**.
 
-**3.LeagueScraperFactory.py**
+### 3.LeagueScraperFactory.py
 
 Es un fichero que siguiendo el patrón **“Factory”**, devuelve una instancia del scraper de la liga que se pida. En la versión actual sólo devuelve scrapers para la liga ACB y Lega.
 
-**4.main.py**
+### 4.main.py
 
 Este fichero es el programa principal, que debe ser ejecutado a través de la línea de comandos. 
 Se le utilizan tres parámetros:
@@ -57,7 +64,7 @@ Se le utilizan tres parámetros:
 Para la práctica se ha decidido solo tomar la liga ABC y Lega (“abc-lega”). 
 Adicional, cabe mencionar que se pueden solicitar los datos de varias ligas separándolas por **“-“**.
 
-**5.Utils.py**
+### 5.Utils.py
 
 Es un fichero que contiene métodos de utilidades:
 
