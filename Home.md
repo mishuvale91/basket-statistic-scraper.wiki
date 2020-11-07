@@ -1,6 +1,6 @@
-**# Bienvenidos al proyecto de basket-statistic-scraper wiki!**
+**Bienvenidos al proyecto de basket-statistic-scraper wiki!**
 
-![basketball](https://www.google.com/imgres?imgurl=https%3A%2F%2Fi.pinimg.com%2F236x%2Fe6%2Fd3%2Fa0%2Fe6d3a09b3a2904b77e8286450e2e7ac8.jpg&imgrefurl=https%3A%2F%2Fwww.pinterest.com%2Fpin%2F333899759873100004%2F&tbnid=Pzkrwm68M4NIxM&vet=12ahUKEwidh5Came_sAhWR6lMKHXaBBL0QMygCegUIARDHAQ..i&docid=QsRUB-GaDKb6_M&w=236&h=314&q=basquetbol&hl=es-419&ved=2ahUKEwidh5Came_sAhWR6lMKHXaBBL0QMygCegUIARDHAQ)
+[[https://github.com/mishuvale91/basket-statistic-scraper/blob/main/basketball.jpg|alt=basketball]]
 
 **Los integrantes son:**
 
