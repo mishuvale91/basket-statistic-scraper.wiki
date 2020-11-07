@@ -26,6 +26,46 @@
 4. main.py
 5. Utils.py
 
+**Descripción de archivos en Pyhton (py)**
+
+**1. ACBStatisticsScraper.py**
+Este fichero se encarga de realizar la extracción de los datos de la liga de baloncesto ACB.
+El método principal es _**getSeasonPlaters(season)**_, esta llama al método _**getSeasonTeams**_, para obtener todos los equipos de una temporada. 
+Después recorre equipo por equipo a través del método _**getTeamGames**_, que el mismo devuelve una lista de los partidos jugados como local por el equipo. 
+Para obtener cada partido se llama al método _**getGamePlayers**_, que se encarga de extraer finalmente las estadísticas de los jugadores que jugaron el partido respectivo.
+
+**2.LegaStatisticsScraper.py**
+Este fichero se encarga de realizar la extracción de los datos de la liga de baloncesto Lega. 
+El proceso de extracción de la información se lo realiza de igual forma como se detallo en el fichero **“ACBStatisticsScraper.py”**.
+
+**3.LeagueScraperFactory.py**
+Es un fichero que siguiendo el patrón **“Factory”**, devuelve una instancia del scraper de la liga que se pida. En la versión actual sólo devuelve scrapers para la liga ACB y Lega.
+
+**4.main.py**
+Este fichero es el programa principal, que debe ser ejecutado a través de la línea de comandos. 
+Se le utilizan tres parámetros:
+
+**1.startSeason:** la temporada inicial desde la que se va a obtener los datos, para la práctica se toma los datos desde el año 2016.
+
+**2.endSeason:** la temporada final hasta la que se va obtener lo datos, para la práctica se toma los datos hasta el año 2020.
+
+**3.league:** se escoge la liga de donde se quiere obtener los datos.
+Para la práctica se ha decidido solo tomar la liga ABC y Lega (“abc-lega”). 
+Adicional, cabe mencionar que se pueden solicitar los datos de varias ligas separándolas por **“-“**.
+
+**5.Utils.py**
+Es un fichero que contiene métodos de utilidades:
+
+•**getArgs:** devuelve los argumentos pasados por línea de comandos en un objeto args.
+
+•**getLogger:** devuelve una instancia del objeto logger.
+
+•**getfilePath:** devuelve el nombre del fichero donde se va almacenar los datos.
+
+•**writeToCSV:** escribe los datos extraídos al fichero csv.
+
+•**getRequest:** realiza la petición get. Se encarga además de controlar el tiempo que tardan las peticiones y añadir un delay en caso de que excedan en cierto margen. 
+
 
 
 
