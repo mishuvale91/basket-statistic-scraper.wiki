@@ -1,8 +1,8 @@
-[[https://github.com/mishuvale91/basket-statistic-scraper/blob/main/logoUOC.PNG|alt=UOC]]
+[[https://github.com/mishuvale91/basket-statistic-scraper/blob/main/fondo/logoUOC.PNG|alt=UOC]]
 
 # Bienvenidos al proyecto de basket-statistic-scraper wiki!
 
-[[https://github.com/mishuvale91/basket-statistic-scraper/blob/main/basketball.jpg|alt=basketball]]
+[[https://github.com/mishuvale91/basket-statistic-scraper/blob/main/fondo/basketball.jpg|alt=basketball]]
 
 ***
 
